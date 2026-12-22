@@ -1,0 +1,7 @@
+*.exe
+server/apache/
+server/php/
+server/mysql/
+server/sendmail/
+server/tmp/
+server/moodledata/

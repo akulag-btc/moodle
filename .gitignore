@@ -1,4 +1,6 @@
 *.exe
+!Start Moodle.exe
+!Stop Moodle.exe
 server/apache/
 server/php/
 server/mysql/
